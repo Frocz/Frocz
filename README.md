@@ -1,50 +1,72 @@
 <p align="center">
-  <img src="assets/logo.png" alt="Logo de Frocz" width="128" />
+  <img src="assets/logo.png" alt="Frocz logo" width="120" />
 </p>
 
-# Frocz
+<h1 align="center">Frocz</h1>
 
-Soy estudiante de 3.er año de Ingeniería en Sistemas de Información en UTN FRC.  
-También soy técnico electrónico. Completé el curso de ciberseguridad.
+<p align="center">
+  <b>Information Systems Engineering · 3rd year · UTN FRC</b><br/>
+  Electronics Technician · Cybersecurity course completed
+</p>
 
-Programo en C++, C#, Node.js, Python y SQL.
+<p align="center">
+  <img alt="UTN FRC 3rd year" src="https://img.shields.io/badge/UTN%20FRC-3rd%20Year-00A3C4?style=for-the-badge" />
+  <img alt="Electronics Technician" src="https://img.shields.io/badge/Electronics-Technician-1D4E89?style=for-the-badge" />
+  <img alt="Cybersecurity completed" src="https://img.shields.io/badge/Cybersecurity-Completed-0F766E?style=for-the-badge" />
+  <img alt="Forensics hobby" src="https://img.shields.io/badge/Forensics%20%26%20Reversing-Hobby-334155?style=for-the-badge" />
+</p>
 
-I identify as a student dedicated to programming, electronics, digital forensics, and reversing techniques.
-
-I am committed to continuous growth, constantly seeking to broaden my expertise in these areas and beyond.
+<p align="center">
+  I study programming, electronics, digital forensics, and reverse engineering.<br/>
+  I am committed to continuous growth across these areas and beyond.
+</p>
 
 ---
 
-### Formación
+### About
 
-| Área | Institución / modalidad | Estado |
+I work from source code down to the operating system and the hardware underneath: applications, managed runtimes, Windows internals, and electronics. That electronics background helps me read low-level behavior with more context.
+
+Digital forensics and reverse engineering are a hobby I practice independently.
+
+### Education
+
+| Area | Institution | Status |
 | --- | --- | --- |
-| Ingeniería en Sistemas de Información | UTN Facultad Regional Córdoba | 3.er año |
-| Técnico electrónico | Formación técnica | Titulado |
-| Ciberseguridad | Curso | Terminado |
-| Forense digital y reversing | Hobby | Práctica personal |
+| Information Systems Engineering | UTN Facultad Regional Córdoba | 3rd year |
+| Electronics Technician | Technical education | Qualified |
+| Cybersecurity | Course | Completed |
+| Digital forensics and reversing | Hobby | Independent practice |
 
-### Perfil técnico
+### Technical focus
 
-Estudio cómo se comporta el software desde el código hasta el sistema: aplicaciones, runtimes administrados, internals de Windows y el hardware que hay debajo. La base de electrónica me sirve para leer el bajo nivel con más criterio.
-
-- **Análisis de malware:** unpacking (VMProtect, Themida, Enigma), análisis estático y dinámico, triage de comportamiento
-- **Windows internals:** drivers de kernel, IOCTL, capa de syscalls, win32k, subsistema de memoria, procesos e hilos
-- **Reverse engineering:** análisis de PE, decompilación, extracción de strings y configuración, reversing de protocolos
-- **Herramientas forenses:** utilidades para recolectar, detectar y exponer artefactos que normalmente quedan ocultos
-- **Integridad de software:** mecanismos de protección, límites de confianza y detección de modificaciones no autorizadas
-
-### Lenguajes
-
-| Lenguaje | Uso |
+| Area | What I study |
 | --- | --- |
-| C++ | Programación de sistemas, tooling nativo y soporte para reversing |
-| C# | Herramientas para Windows y análisis de código administrado |
-| Node.js | Servicios, automatización y herramientas internas |
-| Python | Scripts de análisis, parsers y automatización de laboratorio |
-| SQL | Modelado de datos y consultas forenses |
+| Malware analysis | Unpacking, static and dynamic analysis, behavioral triage |
+| Windows internals | Kernel drivers, IOCTL, syscall layer, win32k, memory, processes and threads |
+| Reverse engineering | PE analysis, decompilation, strings and configuration, protocol reversing |
+| Forensic tooling | Collection, detection, and review of artifacts that are usually hard to see |
+| Software integrity | Protection mechanisms, trust boundaries, and detection of unauthorized changes |
 
-### Laboratorio
+### Languages
+
+<p align="center">
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img alt="C#" src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" />
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+</p>
+
+| Language | Use |
+| --- | --- |
+| C++ | Systems programming, native tooling, and reversing support |
+| C# | Windows tools and managed-code analysis |
+| Node.js | Services, automation, and internal tools |
+| Python | Analysis scripts, parsers, and lab automation |
+| SQL | Data modeling and forensic queries |
+
+### Laboratory
 
 ```cpp
 constexpr const char* tooling[] = {
@@ -53,23 +75,33 @@ constexpr const char* tooling[] = {
 };
 ```
 
-| Herramienta | Rol |
+<p align="center">
+  <img alt="IDA" src="https://img.shields.io/badge/IDA-00A3C4?style=flat-square" />
+  <img alt="Ghidra" src="https://img.shields.io/badge/Ghidra-1D4E89?style=flat-square" />
+  <img alt="x64dbg" src="https://img.shields.io/badge/x64dbg-0F766E?style=flat-square" />
+  <img alt="WinDbg" src="https://img.shields.io/badge/WinDbg-334155?style=flat-square" />
+  <img alt="Sysinternals" src="https://img.shields.io/badge/Sysinternals-00A3C4?style=flat-square" />
+  <img alt="System Informer" src="https://img.shields.io/badge/System%20Informer-1D4E89?style=flat-square" />
+  <img alt="dnSpy" src="https://img.shields.io/badge/dnSpy-512BD4?style=flat-square" />
+</p>
+
+| Tool | Role |
 | --- | --- |
-| IDA | Desensamblado estático y anotación |
-| Ghidra | Decompilación y revisión |
-| x64dbg | Análisis dinámico en user mode |
-| WinDbg | Análisis de kernel y crashes |
-| Sysinternals | Inspección del sistema en vivo |
-| System Informer | Visibilidad de procesos, handles y drivers |
-| dnSpy | Inspección de assemblies .NET |
+| IDA | Static disassembly and annotation |
+| Ghidra | Decompilation and review |
+| x64dbg | User-mode dynamic analysis |
+| WinDbg | Kernel analysis and crash review |
+| Sysinternals | Live system inspection |
+| System Informer | Process, handle, and driver visibility |
+| dnSpy | .NET assembly inspection |
 
-### Estudio actual
+### Current study
 
-- Estructura PE, loaders y comportamiento en runtime
-- Procesos, hilos y memoria en Windows
-- Recolección forense y revisión de artefactos
-- Electrónica aplicada al trabajo de bajo nivel
+- PE structure, loaders, and runtime behavior
+- Processes, threads, and memory on Windows
+- Forensic collection and artifact review
+- Electronics applied to low-level work
 
-### Contacto
+### Contact
 
 GitHub: [github.com/Frocz](https://github.com/Frocz)
