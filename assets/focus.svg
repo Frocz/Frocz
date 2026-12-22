@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="904" viewBox="0 0 1200 904" role="img" aria-label="Focus. Reverse engineering: PE format, loaders, decompilation, protocol analysis. Windows internals: Processes, threads, memory, kernel drivers. Malware analysis: Static and dynamic analysis, unpacking. Digital forensics: Artifact collection and review.">
+  <defs>
+    <linearGradient id="focusAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00D4FF"/>
+      <stop offset="1" stop-color="#1F6FEB"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="902" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+  <text x="48" y="78" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="56" font-weight="700">Focus</text>
+  <rect x="48" y="96" width="112" height="6" rx="3" fill="url(#focusAccent)"/>
+  <rect x="48" y="148" width="1104" height="168" rx="12" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <rect x="48" y="176" width="8" height="112" rx="4" fill="url(#focusAccent)"/>
+  <text x="80" y="210" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="48" font-weight="700">Reverse engineering</text>
+  <text x="80" y="266" fill="#8B949E" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" font-weight="400">PE format, loaders, decompilation, protocol analysis</text>
+  <rect x="48" y="332" width="1104" height="168" rx="12" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <rect x="48" y="360" width="8" height="112" rx="4" fill="url(#focusAccent)"/>
+  <text x="80" y="394" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="48" font-weight="700">Windows internals</text>
+  <text x="80" y="450" fill="#8B949E" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" font-weight="400">Processes, threads, memory, kernel drivers</text>
+  <rect x="48" y="516" width="1104" height="168" rx="12" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <rect x="48" y="544" width="8" height="112" rx="4" fill="url(#focusAccent)"/>
+  <text x="80" y="578" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="48" font-weight="700">Malware analysis</text>
+  <text x="80" y="634" fill="#8B949E" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" font-weight="400">Static and dynamic analysis, unpacking</text>
+  <rect x="48" y="700" width="1104" height="168" rx="12" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <rect x="48" y="728" width="8" height="112" rx="4" fill="url(#focusAccent)"/>
+  <text x="80" y="762" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="48" font-weight="700">Digital forensics</text>
+  <text x="80" y="818" fill="#8B949E" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" font-weight="400">Artifact collection and review</text>
+</svg>

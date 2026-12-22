@@ -1,26 +1,9 @@
-<img src="assets/banner-dark.svg" alt="Frocz: Information Systems and Electronics" width="100%">
+<img src="assets/banner.svg" alt="Frocz. Information Systems · Electronics" width="100%">
 
-## About
+<img src="assets/about.svg" alt="About. I study information systems and electronics, with a focus on low-level software: Windows internals, reverse engineering and digital forensics." width="100%">
 
-I study information systems and electronics, with a focus on low-level software: Windows internals, reverse engineering and digital forensics.
+<img src="assets/focus.svg" alt="Focus. Reverse engineering: PE format, loaders, decompilation, protocol analysis. Windows internals: Processes, threads, memory, kernel drivers. Malware analysis: Static and dynamic analysis, unpacking. Digital forensics: Artifact collection and review." width="100%">
 
-## Focus
+<img src="assets/stack.svg" alt="Stack. Languages: C++, C#, Python, Node.js, SQL. Tools: IDA, Ghidra, x64dbg, WinDbg, dnSpy, Sysinternals, System Informer." width="100%">
 
-| Area | Topics |
-| --- | --- |
-| Reverse engineering | PE format, loaders, decompilation, protocol analysis |
-| Windows internals | Processes, threads, memory, kernel drivers |
-| Malware analysis | Static and dynamic analysis, unpacking |
-| Digital forensics | Artifact collection and review |
-
-## Stack
-
-**Languages:** C++, C#, Python, Node.js, SQL
-
-**Tools:** IDA, Ghidra, x64dbg, WinDbg, dnSpy, Sysinternals, System Informer
-
-## Education
-
-- Information Systems Engineering (in progress)
-- Electronics Technician
-- Cybersecurity course
+<img src="assets/education.svg" alt="Education. Information Systems Engineering (in progress). Electronics Technician. Cybersecurity course." width="100%">
