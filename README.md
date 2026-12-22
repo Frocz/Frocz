@@ -1,9 +1,13 @@
-<p align="left">
-  <img src="assets/banner.svg" alt="Frocz — estudiante de Ingeniería en Sistemas de Información, UTN FRC" width="100%" />
+<p align="center">
+  <img src="assets/logo.png" alt="Logo de Frocz" width="128" />
 </p>
 
+# Frocz
+
 Soy estudiante de Ingeniería en Sistemas de Información en UTN FRC.  
-Curso de ciberseguridad. Programo en C++, C#, Node.js, Python y SQL.
+También soy técnico electrónico. Curso de ciberseguridad.
+
+Programo en C++, C#, Node.js, Python y SQL.
 
 I identify as a student dedicated to programming, electronics, digital forensics, and reversing techniques.
 
@@ -16,13 +20,13 @@ I am committed to continuous growth, constantly seeking to broaden my expertise 
 | Área | Institución / modalidad | Estado |
 | --- | --- | --- |
 | Ingeniería en Sistemas de Información | UTN Facultad Regional Córdoba | Estudiante |
+| Técnico electrónico | Formación técnica | Titulado |
 | Ciberseguridad | Curso | En curso |
-| Electrónica | Estudio independiente | En curso |
 | Forense digital y reversing | Práctica independiente | En curso |
 
 ### Perfil técnico
 
-Estudio cómo se comporta el software desde el código hasta el sistema: aplicaciones, runtimes administrados, internals de Windows y el hardware que hay debajo. Me interesa construir criterio técnico sólido, documentar lo que aprendo y seguir ampliando esa base con trabajo constante.
+Estudio cómo se comporta el software desde el código hasta el sistema: aplicaciones, runtimes administrados, internals de Windows y el hardware que hay debajo. La base de electrónica me sirve para leer el bajo nivel con más criterio.
 
 - **Análisis de malware:** unpacking (VMProtect, Themida, Enigma), análisis estático y dinámico, triage de comportamiento
 - **Windows internals:** drivers de kernel, IOCTL, capa de syscalls, win32k, subsistema de memoria, procesos e hilos
@@ -64,7 +68,7 @@ constexpr const char* tooling[] = {
 - Estructura PE, loaders y comportamiento en runtime
 - Procesos, hilos y memoria en Windows
 - Recolección forense y revisión de artefactos
-- Fundamentos de electrónica aplicados al trabajo de bajo nivel
+- Electrónica aplicada al trabajo de bajo nivel
 
 ### Contacto
 
