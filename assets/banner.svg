@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Frocz — estudiante de Ingeniería en Sistemas de Información en UTN FRC">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10151c"/>
+      <stop offset="1" stop-color="#18222c"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7ad7ff"/>
+      <stop offset="1" stop-color="#1a8fd4"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4f7fa"/>
+      <stop offset="1" stop-color="#b7c2cc"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#2a3846" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <rect width="1200" height="280" fill="url(#grid)" opacity="0.35"/>
+  <rect x="0" y="0" width="8" height="280" fill="url(#cyan)"/>
+
+  <g transform="translate(56 78)">
+    <polygon points="18,8 92,8 118,34 44,34" fill="url(#silver)"/>
+    <polygon points="44,34 118,34 118,58 44,58" fill="#8f9eab"/>
+    <polygon points="18,8 44,34 44,118 18,92" fill="url(#cyan)"/>
+    <polygon points="44,70 96,70 118,92 66,92" fill="#d7eefc"/>
+    <polygon points="66,92 118,92 118,118 44,118" fill="#1a8fd4"/>
+  </g>
+
+  <text x="210" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="16" letter-spacing="2.4" fill="#7ad7ff">UTN FRC  ·  INGENIERÍA EN SISTEMAS DE INFORMACIÓN</text>
+  <text x="210" y="154" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#f4f7fa">Frocz</text>
+  <text x="210" y="194" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#c5d0d8">Programación, electrónica, forense digital y reversing.</text>
+  <rect x="210" y="218" width="72" height="3" fill="#1a8fd4"/>
+
+  <g transform="translate(860 62)" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="0" y="0" font-size="12" letter-spacing="2" fill="#7ad7ff">ÁREAS DE ESTUDIO</text>
+    <rect x="0" y="18" width="270" height="36" rx="4" fill="#223140"/>
+    <text x="16" y="41" font-size="14" fill="#e8eef3">Aplicación  ·  C++  C#  Node.js</text>
+    <rect x="0" y="62" width="270" height="36" rx="4" fill="#1d3344"/>
+    <text x="16" y="85" font-size="14" fill="#e8eef3">Runtime  ·  Python  SQL</text>
+    <rect x="0" y="106" width="270" height="36" rx="4" fill="#1a3d52"/>
+    <text x="16" y="129" font-size="14" fill="#e8eef3">Windows internals</text>
+    <rect x="0" y="150" width="270" height="36" rx="4" fill="#16485f"/>
+    <text x="16" y="173" font-size="14" fill="#e8eef3">Hardware  ·  electrónica</text>
+  </g>
+</svg>
