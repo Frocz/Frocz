@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="592" viewBox="0 0 720 592" role="img" aria-label="Stack. Languages: C++, C#, Python, Node.js, SQL. Tools: IDA, Ghidra, x64dbg, WinDbg, dnSpy, Sysinternals, System Informer.">
+  <defs>
+    <linearGradient id="stackAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00D4FF"/>
+      <stop offset="1" stop-color="#1F6FEB"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="718" height="590" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+  <text x="28" y="44" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" font-weight="700">Stack</text>
+  <rect x="28" y="56" width="64" height="4" rx="2" fill="url(#stackAccent)"/>
+  <text x="28" y="100" fill="#8B949E" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="600">Languages</text>
+  <rect x="28" y="110" width="327" height="52" rx="8" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <text x="42" y="143" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="600">C++</text>
+  <rect x="365" y="110" width="327" height="52" rx="8" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <text x="379" y="143" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="600">C#</text>
+  <rect x="28" y="172" width="327" height="52" rx="8" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <text x="42" y="205" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="600">Python</text>
+  <rect x="365" y="172" width="327" height="52" rx="8" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <text x="379" y="205" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="600">Node.js</text>
+  <rect x="28" y="234" width="327" height="52" rx="8" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <text x="42" y="267" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="600">SQL</text>
+  <text x="28" y="322" fill="#8B949E" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="600">Tools</text>
+  <rect x="28" y="332" width="327" height="52" rx="8" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <text x="42" y="365" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="600">IDA</text>
+  <rect x="365" y="332" width="327" height="52" rx="8" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <text x="379" y="365" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="600">Ghidra</text>
+  <rect x="28" y="394" width="327" height="52" rx="8" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <text x="42" y="427" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="600">x64dbg</text>
+  <rect x="365" y="394" width="327" height="52" rx="8" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <text x="379" y="427" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="600">WinDbg</text>
+  <rect x="28" y="456" width="327" height="52" rx="8" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <text x="42" y="489" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="600">dnSpy</text>
+  <rect x="365" y="456" width="327" height="52" rx="8" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <text x="379" y="489" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="600">Sysinternals</text>
+  <rect x="28" y="518" width="327" height="52" rx="8" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <text x="42" y="551" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="600">System Informer</text>
+</svg>

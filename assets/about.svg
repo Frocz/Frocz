@@ -1,14 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="382" viewBox="0 0 1200 382" role="img" aria-label="About. I study information systems and electronics, with a focus on low-level software: Windows internals, reverse engineering and digital forensics.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="186" viewBox="0 0 1200 186" role="img" aria-label="About. I study information systems and electronics, with a focus on low-level software: Windows internals, reverse engineering and digital forensics.">
   <defs>
     <linearGradient id="aboutAccent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#00D4FF"/>
       <stop offset="1" stop-color="#1F6FEB"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="1198" height="380" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
-  <text x="48" y="78" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="56" font-weight="700">About</text>
-  <rect x="48" y="96" width="112" height="6" rx="3" fill="url(#aboutAccent)"/>
-  <text x="48" y="168" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="44" font-weight="400">I study information systems and electronics,</text>
-  <text x="48" y="230" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="44" font-weight="400">with a focus on low-level software: Windows internals,</text>
-  <text x="48" y="292" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="44" font-weight="400">reverse engineering and digital forensics.</text>
+  <rect x="1" y="1" width="1198" height="184" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+  <text x="32" y="46" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" font-weight="700">About</text>
+  <rect x="32" y="58" width="64" height="4" rx="2" fill="url(#aboutAccent)"/>
+  <text x="32" y="100" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="400">I study information systems and electronics, with a focus on low-level software:</text>
+  <text x="32" y="134" fill="#E6EDF3" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="400">Windows internals, reverse engineering and digital forensics.</text>
 </svg>
