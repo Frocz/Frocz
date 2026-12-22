@@ -4,8 +4,8 @@
 
 # Frocz
 
-Soy estudiante de Ingeniería en Sistemas de Información en UTN FRC.  
-También soy técnico electrónico. Curso de ciberseguridad.
+Soy estudiante de 3.er año de Ingeniería en Sistemas de Información en UTN FRC.  
+También soy técnico electrónico. Completé el curso de ciberseguridad.
 
 Programo en C++, C#, Node.js, Python y SQL.
 
@@ -19,10 +19,10 @@ I am committed to continuous growth, constantly seeking to broaden my expertise 
 
 | Área | Institución / modalidad | Estado |
 | --- | --- | --- |
-| Ingeniería en Sistemas de Información | UTN Facultad Regional Córdoba | Estudiante |
+| Ingeniería en Sistemas de Información | UTN Facultad Regional Córdoba | 3.er año |
 | Técnico electrónico | Formación técnica | Titulado |
-| Ciberseguridad | Curso | En curso |
-| Forense digital y reversing | Práctica independiente | En curso |
+| Ciberseguridad | Curso | Terminado |
+| Forense digital y reversing | Hobby | Práctica personal |
 
 ### Perfil técnico
 
